@@ -1,0 +1,4 @@
+pandas
+matplotlib
+# Optional for full EdgeSimPy integration, depending on environment:
+# edge-sim-py
